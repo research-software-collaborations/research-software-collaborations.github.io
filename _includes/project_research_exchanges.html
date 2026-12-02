@@ -13,9 +13,9 @@
 <div id="current" class="container-fluid">
   <div class="row justify-content-center">
     {% for person in exchanges %}
-      <div class="card" style="width: 10rem;">
-         <img class="card-img-top" src="{{person.photo}}" alt="Card image cap" style="height: 160px; object-fit: cover; object-position: center top;">
-         <div class="card-body d-flex flex-column">
+      <div class="card" style="width: 10rem; padding-top: 8px;">
+         <img src="{{person.photo}}" alt="Card image cap" style="height: 160px; object-fit: cover; object-position: center top; width: 100%;">
+         <div class="card-body d-flex flex-column" style="padding-bottom: 6px;">
            <div class="card-text">
               <b><a href="{{person.permalink}}">{{person.myname}}</a></b><br>
               <small>Hosted by: {{person.host_institution}}</small><br>
