@@ -23,12 +23,12 @@ We are organizing software skills for physics training events.
 Upcoming events include:
 <ul style="list-style-type: circle; padding-left: 20px;">
   {% for event in upcoming %}
-  <li><a href="{{ event.meetingurl }}">{{ event.name }}:
+  <li>
     {%- assign sm = event.startdate | date: "%-m" -%}
     {%- assign em = event.enddate | date: "%-m" -%}
-    {%- if sm == em %} {{ event.startdate | date: "%B %-d" }}-{{ event.enddate | date: "%-d %Y" }}
-    {%- else %} {{ event.startdate | date: "%B %-d" }} - {{ event.enddate | date: "%B %-d %Y" }}
-    {%- endif %}</a></li>
+    {%- if sm == em %}{{ event.startdate | date: "%B %-d" }}-{{ event.enddate | date: "%-d %Y" }}
+    {%- else %}{{ event.startdate | date: "%B %-d" }} - {{ event.enddate | date: "%B %-d %Y" }}
+    {%- endif %}: <a href="{{ event.meetingurl }}">{{ event.name }}</a></li>
   {% else %}
   <li>None currently scheduled.</li>
   {% endfor %}
@@ -38,12 +38,12 @@ Past events include:
 {%- assign past_recent = past | slice: 0, 6 -%}
 <ul style="list-style-type: circle; padding-left: 20px;">
   {% for event in past_recent %}
-  <li><a href="{{ event.meetingurl }}">{{ event.name }}:
+  <li>
     {%- assign sm = event.startdate | date: "%-m" -%}
     {%- assign em = event.enddate | date: "%-m" -%}
-    {%- if sm == em %} {{ event.startdate | date: "%B %-d" }}-{{ event.enddate | date: "%-d %Y" }}
-    {%- else %} {{ event.startdate | date: "%B %-d" }} - {{ event.enddate | date: "%B %-d %Y" }}
-    {%- endif %}</a></li>
+    {%- if sm == em %}{{ event.startdate | date: "%B %-d" }}-{{ event.enddate | date: "%-d %Y" }}
+    {%- else %}{{ event.startdate | date: "%B %-d" }} - {{ event.enddate | date: "%B %-d %Y" }}
+    {%- endif %}: <a href="{{ event.meetingurl }}">{{ event.name }}</a></li>
   {% endfor %}
 </ul>
 <a href="/trainees.html#training-events">See all training events &raquo;</a>
