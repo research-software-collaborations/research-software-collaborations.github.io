@@ -21,7 +21,9 @@
               <small>Hosted by: {{person.host_institution}}</small><br>
            </div>
            <div class="card-text mt-auto"><i>
-             <small>Starting {{ person.dates.start | date: "%B %Y" }}</small>
+             {%- assign sy = person.dates.start | date: "%Y" -%}
+             {%- assign ey = person.dates.end | date: "%Y" -%}
+             <small>{% if sy == ey %}{{ person.dates.start | date: "%b" }}&ndash;{{ person.dates.end | date: "%b %Y" }}{% else %}{{ person.dates.start | date: "%b %Y" }}&ndash;{{ person.dates.end | date: "%b %Y" }}{% endif %}</small>
            </i><br></div>
          </div>
       </div>
