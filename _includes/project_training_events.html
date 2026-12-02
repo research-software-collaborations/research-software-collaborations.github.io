@@ -28,7 +28,7 @@ Upcoming events include:
     {%- assign em = event.enddate | date: "%-m" -%}
     {%- if sm == em %}{{ event.startdate | date: "%B %-d" }}-{{ event.enddate | date: "%-d %Y" }}
     {%- else %}{{ event.startdate | date: "%B %-d" }} - {{ event.enddate | date: "%B %-d %Y" }}
-    {%- endif %}: <a href="{{ event.meetingurl }}">{{ event.name }}</a></li>
+    {%- endif %}: {{ event.location }}: <a href="{{ event.meetingurl }}">{{ event.name }}</a></li>
   {% else %}
   <li>None currently scheduled.</li>
   {% endfor %}
@@ -43,7 +43,7 @@ Past events include:
     {%- assign em = event.enddate | date: "%-m" -%}
     {%- if sm == em %}{{ event.startdate | date: "%B %-d" }}-{{ event.enddate | date: "%-d %Y" }}
     {%- else %}{{ event.startdate | date: "%B %-d" }} - {{ event.enddate | date: "%B %-d %Y" }}
-    {%- endif %}: <a href="{{ event.meetingurl }}">{{ event.name }}</a></li>
+    {%- endif %}: {{ event.location }}: <a href="{{ event.meetingurl }}">{{ event.name }}</a></li>
   {% endfor %}
 </ul>
 <a href="/trainees.html#training-events">See all training events &raquo;</a>
