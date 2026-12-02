@@ -4,7 +4,7 @@ pagetype: exchange
 permalink: exchanges/AnupreetaMore.html
 myname: "Anupreeta More"
 title: "Anupreeta More - Detector Characterisation Software Development for LIGO-India through Collaboration at LIGO Livingston Observatory"
-host_institution: "LIGO Livingston Observatory, Louisiana, USA"
+host_institution: "LIGO Livingston"
 institution: "Inter-University Centre for Astronomy and Astrophysics, IUCAA Pune"
 active: true
 dates:

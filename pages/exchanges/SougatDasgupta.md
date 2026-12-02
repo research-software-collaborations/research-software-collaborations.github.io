@@ -4,7 +4,7 @@ pagetype: exchange
 permalink: exchanges/SougatDasgupta.html
 myname: "Sougat Dasgupta"
 title: "Sougat Dasgupta"
-host_institution: "University of Minnesota Twin Cities"
+host_institution: "University of Minnesota"
 institution: "Indian Institute of Science Education and Research, Thiruvananthapuram"
 active: true
 dates:

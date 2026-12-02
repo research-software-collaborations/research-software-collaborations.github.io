@@ -4,7 +4,7 @@ pagetype: exchange
 permalink: exchanges/HarshadSawant.html
 myname: "Harshad Sawant"
 title: "Harshad Sawant - Strengthening the LIGO Inventory Control System through a Research Software Engineering Collaboration between LIGO Livingston Observatory and IUCAA"
-host_institution: "LIGO Livingston LA, USA"
+host_institution: "LIGO Livingston"
 institution: "Inter-University Center for Astronomy and Astrophysics, IUCAA Pune"
 active: true
 dates:

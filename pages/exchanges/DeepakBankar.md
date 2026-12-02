@@ -4,7 +4,7 @@ pagetype: exchange
 permalink: exchanges/DeepakBankar.html
 myname: "Deepak Bankar"
 title: "Deepak Bankar - Strengthening the LIGO Inventory Control System through a Research Software Engineering Collaboration between LIGO Livingston Observatory and IUCAA"
-host_institution: "LIGO Livingston LA, USA"
+host_institution: "LIGO Livingston"
 institution: "Inter-University Center for Astronomy and Astrophysics, IUCAA Pune"
 active: true
 dates:
