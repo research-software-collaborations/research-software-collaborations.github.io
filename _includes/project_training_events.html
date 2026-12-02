@@ -35,8 +35,9 @@ Upcoming events include:
 </ul>
 
 Past events include:
+{%- assign past_recent = past | slice: 0, 6 -%}
 <ul style="list-style-type: circle; padding-left: 20px;">
-  {% for event in past %}
+  {% for event in past_recent %}
   <li><a href="{{ event.meetingurl }}">{{ event.name }}:
     {%- assign sm = event.startdate | date: "%-m" -%}
     {%- assign em = event.enddate | date: "%-m" -%}
@@ -45,6 +46,7 @@ Past events include:
     {%- endif %}</a></li>
   {% endfor %}
 </ul>
+<a href="/trainees.html#training-events">See all training events &raquo;</a>
 
 Other events will be announced as they are scheduled. Interested in hosting an event? Please
 <a style="display: inline; clear: none;" href="mailto:rsc-inquiries@google-groups.com">contact us</a>.
