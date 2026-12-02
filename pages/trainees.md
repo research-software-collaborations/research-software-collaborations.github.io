@@ -4,8 +4,6 @@ layout: default
 title: Research Software Trainees and Fellowships
 ---
 
-**March 17, 2025: [2025 Trainee program is looking for students and mentors](https://research-software-collaborations.org/trainee_program.html)
-  
 
 ## Research Software Trainees
 
