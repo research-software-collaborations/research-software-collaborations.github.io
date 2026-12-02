@@ -9,8 +9,8 @@ Use the `github-web-dev` conda environment:
 conda create -n github-web-dev -c conda-forge ruby=3.4.8 clang_osx-arm64 -y
 conda run -n github-web-dev bundle install
 
-# Start the server (full build — required when editing _data/ files)
-conda run -n github-web-dev bundle exec jekyll serve
+# Start the server (refreshes Indico cache, then full build)
+conda run -n github-web-dev bundle exec rake serve
 ```
 
 Site is served at http://localhost:4000

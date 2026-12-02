@@ -11,7 +11,7 @@ CLEAN << '_site'
 CLOBBER << '_cache' << '.sass-cache' << '_data/indico'
 
 desc 'Preview on a local machine'
-task :serve do
+task serve: :cache do
   trap('SIGINT') { exit }
   jekyll 'serve', :incremental, :livereload
 end
